@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>Ольга Руднева — психолог, проводник практик. Москва</title>
+<meta name="description" content="Психолог и проводник телесных практик в Москве. Гвоздестояние, какао-церемонии, женские круги, ретриты, индивидуальные сессии." />
+<meta name="theme-color" content="#1F8C82" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..900,30..100&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- breathing scroll indicator (left rail) -->
+<div class="rail" aria-hidden="true">
+  <span class="rail-dot"></span>
+  <span class="rail-line"><span class="rail-fill"></span></span>
+  <span class="rail-num" id="railNum">01</span>
+</div>
+
+<!-- custom cursor halo (desktop only) -->
+<div class="cursor" aria-hidden="true"><span></span></div>
+
+<!-- top bar -->
+<header class="topbar" id="topbar">
+  <a href="#" class="brand" aria-label="Ольга Руднева">
+    <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+      <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="20" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="12.2" cy="24.5" r="6" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="27.8" cy="24.5" r="6" fill="none" stroke="currentColor" stroke-width="1"/>
+    </svg>
+    <span class="brand-text">
+      <em>Ольга</em>
+      <i>Руднева</i>
+    </span>
+  </a>
+
+  <nav class="nav" id="nav" aria-label="Главная навигация">
+    <a href="#about">О себе</a>
+    <a href="#practices">Практики</a>
+    <a href="#calendar">Календарь</a>
+    <a href="#nails">Гвоздестояние</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+
+  <a class="cta cta-small" href="https://t.me/olgina555" target="_blank" rel="noopener">
+    <span>Запись</span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+
+  <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-grid">
+
+    <div class="hero-meta">
+      <span class="kicker"><i></i> Москва · с 2010</span>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line"><span class="word reveal">Тишина,</span></span>
+      <span class="line"><span class="word reveal">в которой</span></span>
+      <span class="line italic"><span class="word reveal">слышно&nbsp;себя.</span></span>
+    </h1>
+
+    <p class="hero-lede reveal">
+      Психолог, мастер какао-церемоний, проводник гвоздестояния.
+      Помогаю почувствовать вкус и яркость жизни, обрести внутреннюю опору
+      и экологично справляться с эмоциями.
+    </p>
+
+    <div class="hero-tags reveal">
+      <span>телесный психолог</span>
+      <i></i>
+      <span>МАК-терапевт</span>
+      <i></i>
+      <span>ведущая женских кругов</span>
+      <i></i>
+      <span>2× рекордсмен России и мира</span>
+    </div>
+
+    <div class="hero-portrait">
+      <!-- flower-of-life sigil behind portrait -->
+      <svg class="sigil" viewBox="-80 -80 160 160" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="0.6">
+          <circle r="22"/>
+          <circle r="22" cx="22"/>
+          <circle r="22" cx="-22"/>
+          <circle r="22" cx="11" cy="19.05"/>
+          <circle r="22" cx="-11" cy="19.05"/>
+          <circle r="22" cx="11" cy="-19.05"/>
+          <circle r="22" cx="-11" cy="-19.05"/>
+          <circle r="44"/>
+          <circle r="55"/>
+        </g>
+        <g class="sigil-ticks" stroke="currentColor" stroke-width="0.5">
+          <line x1="0" y1="-66" x2="0" y2="-60"/>
+          <line x1="0" y1="60" x2="0" y2="66"/>
+          <line x1="-66" y1="0" x2="-60" y2="0"/>
+          <line x1="60" y1="0" x2="66" y2="0"/>
+        </g>
+      </svg>
+      <div class="portrait-frame">
+        <img src="assets/portrait.jpg" alt="Портрет Ольги Рудневой" loading="eager" />
+        <span class="portrait-label">@olgina555</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>scroll</span>
+      <svg viewBox="0 0 12 40" aria-hidden="true"><line x1="6" y1="0" x2="6" y2="34" stroke="currentColor" stroke-width="1"/><path d="M2 30 L6 38 L10 30" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- marquee -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Гвоздестояние</span><i>✦</i>
+    <span>Какао-церемонии</span><i>✦</i>
+    <span>Женские круги</span><i>✦</i>
+    <span>МАК-терапия</span><i>✦</i>
+    <span>Ошо-медитации</span><i>✦</i>
+    <span>Ретриты</span><i>✦</i>
+    <span>Индивидуальные сессии</span><i>✦</i>
+    <span>Гвоздестояние</span><i>✦</i>
+    <span>Какао-церемонии</span><i>✦</i>
+    <span>Женские круги</span><i>✦</i>
+    <span>МАК-терапия</span><i>✦</i>
+    <span>Ошо-медитации</span><i>✦</i>
+    <span>Ретриты</span><i>✦</i>
+    <span>Индивидуальные сессии</span><i>✦</i>
+  </div>
+</div>
+
+<!-- 01 ABOUT -->
+<section class="chapter" id="about" data-num="01">
+  <div class="chapter-head">
+    <span class="chapter-num">01</span>
+    <span class="chapter-label">О себе</span>
+  </div>
+
+  <div class="about">
+    <div class="about-copy">
+      <h2 class="section-title reveal">
+        Пятнадцать лет<br>
+        в психологии и&nbsp;<em>духовных&nbsp;практиках</em>.
+      </h2>
+      <p class="reveal">
+        Меня зовут Ольга Руднева. С вами больше трёхсот человек уже получили
+        свои инсайты на гвоздях, прошли через какао-церемонии, женские круги
+        и ретриты выходного дня.
+      </p>
+      <p class="reveal">
+        Я не обещаю «починить вас за один сеанс». Я создаю пространство, где
+        можно остановиться, услышать тело и найти опору внутри — без надрыва
+        и эзотерических обещаний.
+      </p>
+
+      <ul class="creds">
+        <li><span>☘</span>Психолог, телесный практик</li>
+        <li><span>☘</span>Сертифицированный гвоздетерапевт</li>
+        <li><span>☘</span>Мастер какао-церемоний</li>
+        <li><span>☘</span>МАК-терапевт</li>
+        <li><span>☘</span>Тренер 2-месячной программы медитаций осознанности</li>
+        <li><span>☘</span>Автор курса обучения мастеров по гвоздестоянию</li>
+        <li><span>☘</span>Ведущая женских кругов и Ошо-медитаций</li>
+        <li><span>☘</span>2× рекордсмен России и мира по массовому гвоздестоянию</li>
+      </ul>
+    </div>
+
+    <aside class="about-side">
+      <figure class="about-photo">
+        <img src="assets/nails.jpg" alt="Ольга держит доски для гвоздестояния" loading="lazy" />
+      </figure>
+      <blockquote class="pull">
+        <span class="quote">“</span>
+        Помогаю почувствовать вкус и яркость жизни, обрести внутреннюю опору,
+        гармонию и экологично справляться с эмоциями и тревогой.
+      </blockquote>
+    </aside>
+  </div>
+</section>
+
+<!-- 02 PRACTICES -->
+<section class="chapter chapter-dark" id="practices" data-num="02">
+  <div class="chapter-head">
+    <span class="chapter-num">02</span>
+    <span class="chapter-label">Что я провожу</span>
+  </div>
+
+  <h2 class="section-title big reveal">Практики и&nbsp;<em>форматы&nbsp;работы</em></h2>
+
+  <div class="practices">
+
+    <article class="card" data-card>
+      <div class="card-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="32" cy="32" r="20"/><path d="M32 12v40M12 32h40M18 18l28 28M46 18L18 46"/></g></svg>
+      </div>
+      <h3>Гвоздестояние</h3>
+      <p>Древняя практика перепрошивки тела и психики за два часа. Заряд энергии,
+      сравнимый с двумя неделями отпуска.</p>
+      <span class="card-meta">90–120 мин · от 1 человека</span>
+    </article>
+
+    <article class="card" data-card>
+      <div class="card-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M16 24h32v18a10 10 0 0 1-10 10h-12a10 10 0 0 1-10-10z"/><path d="M48 28h4a6 6 0 0 1 0 12h-4"/><path d="M22 12c0 4 4 4 4 8M32 12c0 4 4 4 4 8M42 12c0 4 4 4 4 8"/></g></svg>
+      </div>
+      <h3>Какао-церемония</h3>
+      <p>Бережный вход в чувствование себя через церемониальный какао.
+      Дыхание, медитация, тёплый круг.</p>
+      <span class="card-meta">2–3 часа · группы до 20</span>
+    </article>
+
+    <article class="card" data-card>
+      <div class="card-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="16" cy="32" r="6"/><circle cx="32" cy="20" r="6"/><circle cx="48" cy="32" r="6"/><circle cx="32" cy="48" r="6"/><path d="M22 32h8M34 22l8 8M42 38l-8 8M30 42l-8-8"/></g></svg>
+      </div>
+      <h3>Женские круги</h3>
+      <p>Пространство, где можно сказать вслух то, что обычно молчит. Без
+      советов и оценок — только ваш голос и поддержка круга.</p>
+      <span class="card-meta">3 часа · 8–14 женщин</span>
+    </article>
+
+    <article class="card" data-card>
+      <div class="card-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="14" y="14" width="14" height="20" rx="2"/><rect x="36" y="30" width="14" height="20" rx="2"/><path d="M28 24l8 6M44 38v6M20 24v-6"/></g></svg>
+      </div>
+      <h3>МАК-терапия</h3>
+      <p>Работа с метафорическими ассоциативными картами — короткий путь
+      к тому, что внутри известно, но ещё не названо словами.</p>
+      <span class="card-meta">60–90 мин · 1 на 1 или в группе</span>
+    </article>
+
+    <article class="card" data-card>
+      <div class="card-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="32" cy="22" r="8"/><path d="M20 50c2-8 6-12 12-12s10 4 12 12"/><path d="M16 56c4-10 10-14 16-14s12 4 16 14"/></g></svg>
+      </div>
+      <h3>Индивидуально</h3>
+      <p>Психологические консультации и диагностические сессии — ежедневно,
+      по записи. Очно в центре Москвы или онлайн.</p>
+      <span class="card-meta">60 мин · 1 на 1</span>
+    </article>
+
+    <article class="card" data-card>
+      <div class="card-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M10 50l12-28 12 22 8-14 12 20"/><circle cx="48" cy="18" r="4"/></g></svg>
+      </div>
+      <h3>Ретриты</h3>
+      <p>Ретриты выходного дня — пауза от привычного режима. Практики,
+      природа, тишина, новые точки сборки.</p>
+      <span class="card-meta">2–3 дня · группы до 16</span>
+    </article>
+  </div>
+</section>
+
+<!-- 03 CALENDAR -->
+<section class="chapter" id="calendar" data-num="03">
+  <div class="chapter-head">
+    <span class="chapter-num">03</span>
+    <span class="chapter-label">Календарь практик · Июнь – Июль 2026</span>
+  </div>
+
+  <div class="cal-wrap">
+
+    <h2 class="section-title reveal">Ближайшие&nbsp;<em>встречи</em></h2>
+
+    <div class="cal-month">
+      <h3 class="month-label"><span>06</span> Июнь</h3>
+      <ol class="timeline">
+        <li class="event" data-event>
+          <time><b>25</b><i>11:00</i></time>
+          <div class="event-body">
+            <h4>Гвоздестояние</h4>
+            <p>Перепрошивка тела и психики. Центр Москвы.</p>
+          </div>
+          <span class="event-tag">практика</span>
+        </li>
+        <li class="event" data-event>
+          <time><b>26</b><i>18:30</i></time>
+          <div class="event-body">
+            <h4>Девичник в ресторане</h4>
+            <p>Тёплый вечер для своих — без программы «должны быть весело».</p>
+          </div>
+          <span class="event-tag">встреча</span>
+        </li>
+        <li class="event" data-event>
+          <time><b>27</b><i>11:00</i></time>
+          <div class="event-body">
+            <h4>Какао-церемония</h4>
+            <p>Церемониальный какао, дыхание, медитация круга.</p>
+          </div>
+          <span class="event-tag">церемония</span>
+        </li>
+        <li class="event" data-event>
+          <time><b>30</b><i>19:00</i></time>
+          <div class="event-body">
+            <h4>Практика гвоздетерапии</h4>
+            <p>Глубокая работа с телом и нервной системой.</p>
+          </div>
+          <span class="event-tag">практика</span>
+        </li>
+      </ol>
+    </div>
+
+    <div class="cal-month">
+      <h3 class="month-label"><span>07</span> Июль</h3>
+      <ol class="timeline">
+        <li class="event" data-event>
+          <time><b>04</b><i>—</i></time>
+          <div class="event-body">
+            <h4>Мощная динамическая медитация</h4>
+            <p>Активная медитация Ошо — выход через тело.</p>
+          </div>
+          <span class="event-tag">медитация</span>
+        </li>
+        <li class="event" data-event>
+          <time><b>05</b><i>—</i></time>
+          <div class="event-body">
+            <h4>Девичник с МАК-картами</h4>
+            <p>Тёплая встреча, ресторан, метафорические карты.</p>
+          </div>
+          <span class="event-tag">встреча</span>
+        </li>
+        <li class="event featured" data-event>
+          <time><b>10</b><i>11:45</i></time>
+          <div class="event-body">
+            <h4>Большое мероприятие: уверенность, проявленность, нетворкинг</h4>
+            <p>Практики на проявленность и тренинг самопрезентации. <a href="#meet">подробнее ниже →</a></p>
+          </div>
+          <span class="event-tag tag-hot">бесплатно по записи</span>
+        </li>
+        <li class="event" data-event>
+          <time><b>12</b><i>—</i></time>
+          <div class="event-body">
+            <h4>Ретрит выходного дня</h4>
+            <p>Пауза, природа, практики, тишина.</p>
+          </div>
+          <span class="event-tag">ретрит</span>
+        </li>
+        <li class="event" data-event>
+          <time><b>15</b><i>—</i></time>
+          <div class="event-body">
+            <h4>Внутренняя опора + дорожка из гвоздей</h4>
+            <p>Телесная и медитативная работа.</p>
+          </div>
+          <span class="event-tag">практика</span>
+        </li>
+        <li class="event" data-event>
+          <time><b>17</b><i>—</i></time>
+          <div class="event-body">
+            <h4>Фотоужин</h4>
+            <p>Камерная встреча с фотосъёмкой.</p>
+          </div>
+          <span class="event-tag">встреча</span>
+        </li>
+        <li class="event" data-event>
+          <time><b>19</b><i>—</i></time>
+          <div class="event-body">
+            <h4>Женский круг</h4>
+            <p>Без советов и оценок. Только круг и ваш голос.</p>
+          </div>
+          <span class="event-tag">круг</span>
+        </li>
+        <li class="event" data-event>
+          <time><b>21</b><i>—</i></time>
+          <div class="event-body">
+            <h4>Гвоздестояние</h4>
+            <p>Сеанс одновременной перепрошивки тела и психики.</p>
+          </div>
+          <span class="event-tag">практика</span>
+        </li>
+      </ol>
+    </div>
+
+    <p class="cal-note">При бронировании заранее — самые выгодные условия. Оплата заранее, возврат при отмене с вашей стороны не предусмотрен.</p>
+
+  </div>
+</section>
+
+<!-- 04 FEATURED MEETING -->
+<section class="chapter chapter-warm" id="meet" data-num="04">
+  <div class="chapter-head">
+    <span class="chapter-num">04</span>
+    <span class="chapter-label">10 июля · бесплатная встреча</span>
+  </div>
+
+  <div class="meet">
+    <div class="meet-copy">
+      <h2 class="section-title reveal">
+        Душевная встреча&nbsp;<em>для&nbsp;женщин</em>
+        <span class="dot">·</span>
+        <span class="date">10.07</span>
+      </h2>
+
+      <p class="reveal">
+        Про настоящие барьеры. Про то, что незаметно, но прочно держит тебя
+        в клетке и не даёт выходить на желаемый уровень дохода, реализации,
+        отношений и признания.
+      </p>
+
+      <ul class="bars">
+        <li><b>01</b> Страх проявляться и быть осуждённой</li>
+        <li><b>02</b> Установки «я недостаточно хороша»</li>
+        <li><b>03</b> Внутренний запрет на яркость и собственное мнение</li>
+        <li><b>04</b> Отсутствие внутренней опоры — поиск одобрения снаружи</li>
+        <li><b>05</b> Телесные зажимы, копившиеся годами</li>
+      </ul>
+
+      <div class="meet-program">
+        <h4>В программе</h4>
+        <p>Работа с негативными установками. Медитация и практика для снятия
+        телесных зажимов. Тренинг по самопрезентации. Необычный нетворкинг
+        в безопасном пространстве. Розыгрыш подарков.</p>
+      </div>
+
+      <div class="meet-info">
+        <div><span>Когда</span><b>10 июля · 11:45 — 15:00</b></div>
+        <div><span>Где</span><b>Центр Москвы, красивое пространство</b></div>
+        <div><span>Вход</span><b>Бесплатно по регистрации</b></div>
+        <div><span>Ведущие</span><b>Ольга Руднева · Любовь, игропрактик</b></div>
+      </div>
+
+      <a class="cta cta-big" href="https://t.me/olgina555" target="_blank" rel="noopener">
+        <span>Зарегистрироваться</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <p class="meet-fine">Есть платный тариф с самопрезентацией · 1 спикерское место.</p>
+    </div>
+
+    <figure class="meet-photo">
+      <img src="assets/circle.jpg" alt="Женский круг на практике" loading="lazy" />
+      <figcaption>Прошлый круг · Москва</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 05 NAILS DEEP -->
+<section class="chapter" id="nails" data-num="05">
+  <div class="chapter-head">
+    <span class="chapter-num">05</span>
+    <span class="chapter-label">Подробно о гвоздестоянии</span>
+  </div>
+
+  <div class="nails">
+
+    <h2 class="section-title big reveal">
+      Это не экстрим.<br>
+      Это&nbsp;<em>тишина</em>&nbsp;под ногами.
+    </h2>
+
+    <p class="lede reveal">
+      Знакомо чувство, когда живёшь на автопилоте? Спина затекла от
+      компьютерного кресла, голова гудит от тревог, а до тела вообще руки
+      не доходят. Есть способ освежиться за два часа.
+    </p>
+
+    <div class="nails-grid">
+      <div class="np" data-card>
+        <span class="np-num">01</span>
+        <h4>Выключает внутренний диалог</h4>
+        <p>Мозг замолкает, и вы наконец слышите тишину. А в ней — ответы.</p>
+      </div>
+      <div class="np" data-card>
+        <span class="np-num">02</span>
+        <h4>Запускает саморегуляцию</h4>
+        <p>Уходит стресс, напряжение, усталость. Тело вспоминает, как это — быть здоровым.</p>
+      </div>
+      <div class="np" data-card>
+        <span class="np-num">03</span>
+        <h4>Даёт заряд энергии</h4>
+        <p>Сравнимый с двумя неделями отпуска. Проверено тысячами стоявших.</p>
+      </div>
+      <div class="np" data-card>
+        <span class="np-num">04</span>
+        <h4>Снимает творческий блок</h4>
+        <p>После практики мир видится ярче, а решения находятся легко.</p>
+      </div>
+    </div>
+
+    <div class="nails-flow">
+      <h4>Как проходит</h4>
+      <ol>
+        <li><b>Теория</b><span>Как и почему это работает</span></li>
+        <li><b>Дыхание</b><span>Техники для мягкого входа в практику</span></li>
+        <li><b>Медитация</b><span>Расслабление перед стоянием</span></li>
+        <li><b>Постановка</b><span>На гвозди — с моей поддержкой рядом</span></li>
+        <li><b>Сама практика</b><span>Глубокое путешествие внутрь</span></li>
+        <li><b>Выход</b><span>Обмен ощущениями и осознаниями</span></li>
+      </ol>
+    </div>
+
+  </div>
+</section>
+
+<!-- NUMBERS -->
+<section class="numbers" aria-label="Цифры">
+  <div class="n-item" data-count="15">
+    <span class="n-val"><b>15</b><i>+</i></span>
+    <span class="n-lbl">лет в&nbsp;психологии<br>и духовных&nbsp;практиках</span>
+  </div>
+  <div class="n-item" data-count="300">
+    <span class="n-val"><b>300</b><i>+</i></span>
+    <span class="n-lbl">человек получили<br>инсайты на&nbsp;гвоздях</span>
+  </div>
+  <div class="n-item" data-count="2">
+    <span class="n-val"><b>2</b><i>×</i></span>
+    <span class="n-lbl">рекордсмен России<br>и&nbsp;мира</span>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="chapter chapter-ink" id="contact" data-num="06">
+  <div class="chapter-head light">
+    <span class="chapter-num">06</span>
+    <span class="chapter-label">Связаться</span>
+  </div>
+
+  <div class="contact">
+    <h2 class="section-title big light reveal">
+      Напишите&nbsp;<em>в&nbsp;удобный</em>&nbsp;вам канал.
+    </h2>
+
+    <p class="contact-lede reveal">
+      Для записи на индивидуальную сессию или мероприятие — пишите в Telegram.
+      Я отвечу лично.
+    </p>
+
+    <ul class="channels">
+      <li>
+        <a href="https://t.me/olgina555" target="_blank" rel="noopener">
+          <span class="ch-label">Telegram · личные сообщения</span>
+          <span class="ch-val">@olgina555</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M19 5H8M19 5v11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="https://wa.me/79645729955" target="_blank" rel="noopener">
+          <span class="ch-label">WhatsApp · телефон</span>
+          <span class="ch-val">+7 964 572 99 55</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M19 5H8M19 5v11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="https://t.me/Timeofinsights" target="_blank" rel="noopener">
+          <span class="ch-label">Telegram-канал</span>
+          <span class="ch-val">Time of insights</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M19 5H8M19 5v11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="https://max.ru/join/OIjZRLgYDOIm-Y_6iTUnQkkPV2tHGjKQ9x4J9UNF1bU" target="_blank" rel="noopener">
+          <span class="ch-label">Канал в MAX</span>
+          <span class="ch-val">Присоединиться</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M19 5H8M19 5v11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="https://instagram.com/orudn.soul" target="_blank" rel="noopener">
+          <span class="ch-label">Instagram</span>
+          <span class="ch-val">@orudn.soul</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M19 5H8M19 5v11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="https://t.me/ClientsInsights" target="_blank" rel="noopener">
+          <span class="ch-label">Отзывы клиентов</span>
+          <span class="ch-val">Канал отзывов</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M19 5H8M19 5v11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </a>
+      </li>
+    </ul>
+
+    <div class="contact-bonus">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.9 5.8 21.3l2.4-7.4L2 9.4h7.6z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+      <p>В подарок за подписку на Telegram-канал — медитация для отслеживания и гармонизации состояния на каждый день.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <span class="f-brand">Ольга Руднева</span>
+      <p>Психолог · проводник практик. Москва.</p>
+    </div>
+    <div class="f-cols">
+      <a href="#about">О себе</a>
+      <a href="#practices">Практики</a>
+      <a href="#calendar">Календарь</a>
+      <a href="#nails">Гвоздестояние</a>
+      <a href="#contact">Контакты</a>
+    </div>
+    <div class="f-fine">
+      <p>© 2026 · Сайт сделан с любовью к ремеслу и тишине.</p>
+      <p>Запись и оплата — через Telegram <a href="https://t.me/olgina555" target="_blank" rel="noopener">@olgina555</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
